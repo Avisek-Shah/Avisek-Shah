@@ -56,3 +56,6 @@ A Telegram-based expense tracker for recording shared expenses and tracking room
 [Portfolio](https://avishekshah.netlify.app)  
 [LinkedIn](https://www.linkedin.com/in/abhishek-kumar-shah-811420230)  
 [GitHub](https://github.com/Avisek-Shah)
+
+📊 Contribution Activity
+<p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=Avisek-Shah&theme=github-compact&hide_border=true" alt="Avishek's contribution activity graph" /> </p>
