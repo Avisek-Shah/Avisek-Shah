@@ -1,6 +1,3 @@
-
-![Abhishek Kumar Shah - Software Developer](profile-banner.png)
-
 # Abhishek Kumar Shah
 
 **Software Developer**
