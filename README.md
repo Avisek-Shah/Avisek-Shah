@@ -1,12 +1,13 @@
-&#x20;\<p align="center">   \<img src="profile-banner.png" alt="Abhishek Kumar Shah — Software Developer" width="100%" /> \</p>
 
-\<h1 align="center">Abhishek Kumar Shah\</h1>
+![Abhishek Kumar Shah - Software Developer](profile-banner.png)
 
-\<p align="center">   Software Developer \</p>
+# Abhishek Kumar Shah
 
-\<p align="center">   Building reliable, user-focused web applications with modern frontend technologies and practical backend integrations. \</p>
+**Software Developer**
 
-\<p align="center">   \<a href="[https://avishekshah.netlify.app](https://avishekshah.netlify.app)">Portfolio\</a>   \&nbsp; · \&nbsp;   \<a href="[https://www.linkedin.com/in/abhishek-kumar-shah-811420230](https://www.linkedin.com/in/abhishek-kumar-shah-811420230)">LinkedIn\</a>   \&nbsp; · \&nbsp;   \<a href="[https://github.com/Avisek-Shah](https://github.com/Avisek-Shah)">GitHub\</a> \</p>
+Building reliable, user-focused web applications with modern frontend technologies and practical backend integrations.
+
+[Portfolio](https://avishekshah.netlify.app) · [LinkedIn](https://www.linkedin.com/in/abhishek-kumar-shah-811420230) · [GitHub](https://github.com/Avisek-Shah)
 
 ---
 
@@ -20,19 +21,19 @@ I enjoy working across the frontend and application layers, collaborating with t
 
 ## Technical Skills
 
-**Frontend**
+**Frontend**  
 React · Next.js · TypeScript · JavaScript · HTML · CSS
 
-**UI & Styling**
+**UI & Styling**  
 Material UI · Tailwind CSS · shadcn/ui
 
-**APIs & Data**
+**APIs & Data**  
 GraphQL · Apollo Client · REST APIs · Axios
 
-**Testing & Tools**
+**Testing & Tools**  
 Vitest · Jest · Git · GitHub · SonarQube
 
-**Additional Technologies**
+**Additional Technologies**  
 Laravel · PHP · Prisma · PostgreSQL
 
 ## Selected Project
@@ -55,6 +56,6 @@ A Telegram-based expense tracker for recording shared expenses and tracking room
 
 ## Connect
 
-- Portfolio: [avishekshah.netlify.app](https://avishekshah.netlify.app)
-- LinkedIn: [Abhishek Kumar Shah](https://www.linkedin.com/in/abhishek-kumar-shah-811420230)
-- GitHub: [Avisek-Shah](https://github.com/Avisek-Shah)
+[Portfolio](https://avishekshah.netlify.app)  
+[LinkedIn](https://www.linkedin.com/in/abhishek-kumar-shah-811420230)  
+[GitHub](https://github.com/Avisek-Shah)
